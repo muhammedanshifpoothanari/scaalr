@@ -9,25 +9,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: 'SCAALR | The Future Standard of Transportation',
-  description: 'From RC vehicles and drones to full-scale automotive. SCAALR is redefining what transportation means.',
-  generator: 'anshif.dev',
-  // icons: {
-  //   icon: [
-  //     {
-  //       url: '/icon-light-32x32.png',
-  //       media: '(prefers-color-scheme: light)',
-  //     },
-  //     {
-  //       url: '/icon-dark-32x32.png',
-  //       media: '(prefers-color-scheme: dark)',
-  //     },
-  //     {
-  //       url: '/icon.svg',
-  //       type: 'image/svg+xml',
-  //     },
-  //   ],
-    apple: '/apple-icon.png',
-  },
+  description: 'From RC vehicles and drones to full-scale automotive. SCAALR is redefining what transportation means.'
 }
 
 export default function RootLayout({
@@ -44,3 +26,23 @@ export default function RootLayout({
     </html>
   )
 }
+
+
+//  generator: 'anshif.dev',
+  // icons: {
+  //   icon: [
+  //     {
+  //       url: '/icon-light-32x32.png',
+  //       media: '(prefers-color-scheme: light)',
+  //     },
+  //     {
+  //       url: '/icon-dark-32x32.png',
+  //       media: '(prefers-color-scheme: dark)',
+  //     },
+  //     {
+  //       url: '/icon.svg',
+  //       type: 'image/svg+xml',
+  //     },
+  //   ],
+  //   apple: '/apple-icon.png',
+  // },
